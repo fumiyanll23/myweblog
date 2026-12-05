@@ -1,4 +1,141 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[MyWeblog]]></title><description><![CDATA[MyWeblog]]></description><link>http://github.com/dylang/node-rss</link><generator>GatsbyJS</generator><lastBuildDate>Wed, 28 Oct 2026 19:27:53 GMT</lastBuildDate><item><title><![CDATA[第4期BBリーグ名古屋レギュラー第3節 自己観戦記]]></title><description><![CDATA[この記事は第4期BBリーグ名古屋レギュラー第3節の自己観戦記です．]]></description><link>https://fumiyanll23.com/posts/review-bb-league-nagoya-04th-regular-03</link><guid isPermaLink="false">https://fumiyanll23.com/posts/review-bb-league-nagoya-04th-regular-03</guid><pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;はじめに&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB&quot; aria-label=&quot;はじめに permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;はじめに&lt;/h2&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[MyWeblog]]></title><description><![CDATA[MyWeblog]]></description><link>http://github.com/dylang/node-rss</link><generator>GatsbyJS</generator><lastBuildDate>Sat, 05 Dec 2026 20:05:20 GMT</lastBuildDate><item><title><![CDATA[「TMCIT x 大和セキュリティDFIR忍者チャレンジ」に参加した話]]></title><description><![CDATA[2025/02/22-02/24の3日間で 「TMCIT x 大和セキュリティDFIR忍者チャレンジ」へ参加したので，その参加記を(今更ながら)綴っていきます．]]></description><link>https://fumiyanll23.com/posts/attend-yamasec-2025-windows-dfir</link><guid isPermaLink="false">https://fumiyanll23.com/posts/attend-yamasec-2025-windows-dfir</guid><pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;はじめに&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB&quot; aria-label=&quot;はじめに permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;2025/02/22-02/24の3日間で 「TMCIT x 大和セキュリティDFIR忍者チャレンジ」へ参加したので，その参加記を(今更ながら)綴っていきます．&lt;/p&gt;
+&lt;h2 id=&quot;tmcit-x-大和セキュリティdfir忍者チャレンジとは&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#tmcit-x-%E5%A4%A7%E5%92%8C%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3dfir%E5%BF%8D%E8%80%85%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A8%E3%81%AF&quot; aria-label=&quot;tmcit x 大和セキュリティdfir忍者チャレンジとは permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;「TMCIT x 大和セキュリティDFIR忍者チャレンジ」とは?&lt;/h2&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 960px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/cf49cf47c9347aed7a7d5458f7c7ec91/d2602/20250222_event-title.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 56.25%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAALABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgQA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/2gAMAwEAAhADEAAAAY643UnDH//EABkQAAMBAQEAAAAAAAAAAAAAAAABAgMTEv/aAAgBAQABBQLOfdcUaKYpU0dLHTZ//8QAFREBAQAAAAAAAAAAAAAAAAAAEBH/2gAIAQMBAT8Bh//EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAgBAgEBPwG4r//EABkQAAMAAwAAAAAAAAAAAAAAAAABERIhMv/aAAgBAQAGPwKEJiVM6Ns//8QAGRABAAMBAQAAAAAAAAAAAAAAAQARITFh/9oACAEBAAE/IRFVxeTEd13SZ8cvkTsDPZFrRn//2gAMAwEAAgADAAAAEAjf/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQBB/9oACAEDAQE/EFYwN//EABcRAQEBAQAAAAAAAAAAAAAAAAEAIUH/2gAIAQIBAT8QOxIXL//EABoQAAMBAQEBAAAAAAAAAAAAAAABESFhMbH/2gAIAQEAAT8QW8ics1yZ50W1EsI+FVoRH0ZNGXg7jfkWVn//2Q==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;picture&gt;
+          &lt;source
+              srcset=&quot;/static/cf49cf47c9347aed7a7d5458f7c7ec91/8ac56/20250222_event-title.webp 240w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/d3be9/20250222_event-title.webp 480w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/e46b2/20250222_event-title.webp 960w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/f992d/20250222_event-title.webp 1440w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/882b9/20250222_event-title.webp 1920w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/b33a3/20250222_event-title.webp 4032w&quot;
+              sizes=&quot;(max-width: 960px) 100vw, 960px&quot;
+              type=&quot;image/webp&quot;
+            /&gt;
+          &lt;source
+            srcset=&quot;/static/cf49cf47c9347aed7a7d5458f7c7ec91/09b79/20250222_event-title.jpg 240w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/7cc5e/20250222_event-title.jpg 480w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/6a068/20250222_event-title.jpg 960w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/644c5/20250222_event-title.jpg 1440w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/0f98f/20250222_event-title.jpg 1920w,
+/static/cf49cf47c9347aed7a7d5458f7c7ec91/d2602/20250222_event-title.jpg 4032w&quot;
+            sizes=&quot;(max-width: 960px) 100vw, 960px&quot;
+            type=&quot;image/jpeg&quot;
+          /&gt;
+          &lt;img
+            class=&quot;gatsby-resp-image-image&quot;
+            src=&quot;/static/cf49cf47c9347aed7a7d5458f7c7ec91/6a068/20250222_event-title.jpg&quot;
+            alt=&quot;会場である，東京都立産業技術高等専門学校・品川キャンパス&quot;
+            title=&quot;会場である，東京都立産業技術高等専門学校・品川キャンパス&quot;
+            loading=&quot;lazy&quot;
+            decoding=&quot;async&quot;
+            style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+          /&gt;
+        &lt;/picture&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.metro-cit.ac.jp/&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;東京都立産業技術高等専門学校 (TMCIT)&lt;/a&gt;と&lt;a href=&quot;https://yamatosecurity.connpass.com/&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;大和セキュリティ&lt;/a&gt;共催の，Windows DFIR&lt;sup id=&quot;fnref-1&quot;&gt;&lt;a href=&quot;#fn-1&quot; class=&quot;footnote-ref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;に関する勉強会です．
+内容の詳細は&lt;a href=&quot;https://yamatosecurity.connpass.com/event/342739/&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;こちらのイベントページ&lt;/a&gt;に任せます．
+概要としてはWindows AD環境で発生したセキュリティインシデントをチームで調査し，その調査結果を発表するというものでした．
+初心者も取り組みやすいように，1日目の午前中でWindows DFIRの入門レベルに関する講義が実施され，またインシデントを追究するためのヒントがCTF形式で提供されました．&lt;/p&gt;
+&lt;h2 id=&quot;ctf&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#ctf&quot; aria-label=&quot;ctf permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;CTF&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;CTF参加は，個人では片手で数えられる程度はある．ただし，チームでは初めて&lt;/li&gt;
+&lt;li&gt;[超主観] リーダーが優秀だった．調査メンバー(他5人)が各々担当した問題に集中できるよう，進捗管理，問題割振，タイムライン作成などをやってくれた&lt;/li&gt;
+&lt;li&gt;調査メンバー同士で自身が解く問題を共有し，重複がないように注意した．また，行き詰まった際には気軽にhelpを求められた&lt;/li&gt;
+&lt;li&gt;1日目終了時点+αで堂々の1位!!(他メンバーが)強すぎました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;特別講演&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#%E7%89%B9%E5%88%A5%E8%AC%9B%E6%BC%94&quot; aria-label=&quot;特別講演 permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;特別講演&lt;/h2&gt;
+&lt;p&gt;2, 3日目には下記メンバー(敬称略)による講演が実施されました．なお，講演資料は公開されているもの，かつ見つけられたもののみリンクを記載しています:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;NOCチーム (:= 本イベントのネットワークなどのインフラを準備，運用してくださったTMCITの学生たち)&lt;/li&gt;
+&lt;li&gt;Beyond the Code: AI as the Vanguard of Malware Analysis (PINKSAWTOOTH)&lt;/li&gt;
+&lt;li&gt;ETWをめぐる攻防 (北原憲)&lt;/li&gt;
+&lt;li&gt;脅威インテリジェンス + SIGMAから始めるDetection Engineering (石川朝久)
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://speakerdeck.com/scientia/detection-enginering-with-cti-and-sigma&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;講演資料&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Active Directory攻防 ※よく見る脆弱性 (Ruslan Sayfiev)
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://speakerdeck.com/cryptopeg/active-directorykoubou&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;講演資料&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;文芸的ログ分析の試み (渡辺慎太郎)&lt;/li&gt;
+&lt;li&gt;DFIR忍者チャレンジその後に (川崎隆哉)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;おわりに&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#%E3%81%8A%E3%82%8F%E3%82%8A%E3%81%AB&quot; aria-label=&quot;おわりに permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;おわりに&lt;/h2&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 960px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/4aa9fc3fbf5f399543bae70b145e263e/d3c45/20250224_awards.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 133.33333333333331%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEEBQMG/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAXZPRGKMNLt5xFZMH//EABsQAAICAwEAAAAAAAAAAAAAAAIDAAEEEzMR/9oACAEBAAEFAlLHUK13MwaF6eI35M3snjMvruYM3MllZT//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AR//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AR//xAAfEAACAgEEAwAAAAAAAAAAAAAAAQIREBIhMoEzcZH/2gAIAQEABj8Ci9KPGvhUVSojjoj6x0UpOjmzd2f/xAAeEAADAAIBBQAAAAAAAAAAAAAAAREhMXFBYYGRwf/aAAgBAQABPyG3Oc3DbM5EspMIb1jGGvjHEnnZr4kE5Ogr/cdVzdz/2gAMAwEAAgADAAAAEGvmsv/EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8QH//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8QH//EABsQAQEBAQADAQAAAAAAAAAAAAERACExUfDh/9oACAEBAAE/EGo3b1VrgQ9k5VUznCzSjz9u5Gguivz3EXfi5zwTCt8dyIFIB8ZJvl99weMqrN//2Q==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;picture&gt;
+          &lt;source
+              srcset=&quot;/static/4aa9fc3fbf5f399543bae70b145e263e/8ac56/20250224_awards.webp 240w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/d3be9/20250224_awards.webp 480w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/e46b2/20250224_awards.webp 960w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/f992d/20250224_awards.webp 1440w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/882b9/20250224_awards.webp 1920w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/8ef14/20250224_awards.webp 3472w&quot;
+              sizes=&quot;(max-width: 960px) 100vw, 960px&quot;
+              type=&quot;image/webp&quot;
+            /&gt;
+          &lt;source
+            srcset=&quot;/static/4aa9fc3fbf5f399543bae70b145e263e/09b79/20250224_awards.jpg 240w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/7cc5e/20250224_awards.jpg 480w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/6a068/20250224_awards.jpg 960w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/644c5/20250224_awards.jpg 1440w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/0f98f/20250224_awards.jpg 1920w,
+/static/4aa9fc3fbf5f399543bae70b145e263e/d3c45/20250224_awards.jpg 3472w&quot;
+            sizes=&quot;(max-width: 960px) 100vw, 960px&quot;
+            type=&quot;image/jpeg&quot;
+          /&gt;
+          &lt;img
+            class=&quot;gatsby-resp-image-image&quot;
+            src=&quot;/static/4aa9fc3fbf5f399543bae70b145e263e/6a068/20250224_awards.jpg&quot;
+            alt=&quot;表彰状&quot;
+            title=&quot;表彰状&quot;
+            loading=&quot;lazy&quot;
+            decoding=&quot;async&quot;
+            style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+          /&gt;
+        &lt;/picture&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;我々Team 8は見事，総合成績2位を受賞しました．
+総じて楽しかったです!!!&lt;/p&gt;
+&lt;div class=&quot;footnotes&quot;&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn-1&quot;&gt;DFIR (Digital Forensics &amp;#x26; Incident Response) とは，「インシデントレスポンスや法的紛争・訴訟に際し、電磁的記録の証拠保全及び調査・分析を行うとともに、電磁的記録の改ざん・毀損等についての分析・情報収集等を行う一連の科学的調査手法・技術」です． (引用: &lt;a href=&quot;https://digitalforensic.jp/home/what-df/&quot; target=&quot;_blank&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;デジタル・フォレンジック研究会&lt;/a&gt;)&lt;a href=&quot;#fnref-1&quot; class=&quot;footnote-backref&quot;&gt;↩&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content:encoded></item><item><title><![CDATA[第4期BBリーグ名古屋レギュラー第3節 自己観戦記]]></title><description><![CDATA[この記事は第4期BBリーグ名古屋レギュラー第3節の自己観戦記です．]]></description><link>https://fumiyanll23.com/posts/review-bb-league-nagoya-04th-regular-03</link><guid isPermaLink="false">https://fumiyanll23.com/posts/review-bb-league-nagoya-04th-regular-03</guid><pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;はじめに&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB&quot; aria-label=&quot;はじめに permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;はじめに&lt;/h2&gt;
 &lt;p&gt;この記事は第4期BBリーグ名古屋レギュラー第3節の自己観戦記です．
 本節は撮影卓での闘牌ではないため，自身のスマホで録画した対局を見ながらあーだこーだ振返っていきたいと思います．
 適宜当時の手牌や河も掲載しているので，しばしお付き合いくださいませ～．&lt;/p&gt;

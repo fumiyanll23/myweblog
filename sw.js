@@ -36,14 +36,14 @@ self.__precacheManifest = [
     "url": "styles.0d19eddfc18f13549d76.css"
   },
   {
-    "url": "app-32838e1adc0537bd817c.js"
+    "url": "app-e04e39ed5d433f0038d6.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "9b477afd71d2de647a6b4f4429bb3ff2"
+    "revision": "1dd04c5e35ce2af7aab4075a71914751"
   },
   {
-    "url": "polyfill-8952ce12483ec176ce35.js"
+    "url": "polyfill-8d25a1a9469f77ae88db.js"
   },
   {
     "url": "manifest.webmanifest",
@@ -157,7 +157,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/app-32838e1adc0537bd817c.js`))) {
+  if (!resources || !(await caches.match(`/app-e04e39ed5d433f0038d6.js`))) {
     return await fetch(event.request)
   }
 
